@@ -1,66 +1,76 @@
-# 📊 Linear Regression — Gradient Descent vs Normal Equation
-
-📌 **Project Overview**  
-This project implements and compares two methods to solve Linear Regression:
-- ✅ **Closed-form solution (Normal Equation)**
-- 🔁 **Gradient Descent (implemented from scratch)**
-
-Synthetic data is generated using the equation:
-\[
-y = 3 + 4x + \epsilon \quad \text{where} \quad \epsilon \sim \mathcal{N}(0, 1)
-\]
+# 📘 NLP Text Processing & NER Assignment
 
 ---
 
-🚀 **How to Run the Code**
+## 📝 Project Overview 
 
-Follow these steps to run the project:
+This repository contains solutions for two NLP coding tasks using Python:
 
-1️⃣ **Clone the Repository**
+1. **Text Preprocessing with NLTK**
+   - Tokenization  
+   - Stopword removal  
+   - Lemmatization (no stemming)  
+   - Keeping only **verbs and nouns** using POS tags  
 
-git clone https://github.com/varshika66/Gradient-Descent-assignment-
-cd linear-regression-assignment
+2. **Named Entity Recognition (NER) & Pronoun Ambiguity Warning**
+   - Extracting named entities from a sentence using an NLP model  
+   - Detecting possible pronoun ambiguity based on the presence of *“he”*, *“she”*, or *“they”*  
 
-2️⃣ **Install Required Dependencies**
+These tasks demonstrate core NLP skills: preprocessing pipeline construction, basic linguistic analysis, and using modern NLP libraries for NER and simple ambiguity detection.
+
+---
+
+---
+
+▶️ How to Run Both Scripts
+1. Install Dependencies
+
+In your project folder, create a requirements.txt like:
+
+NLTK
+spaCy
+
+
+Then install:
 
 pip install -r requirements.txt
 
+2. Download spaCy Model (Optional if script already does it)
 
-3️⃣ **Run the Script**
+You can do this manually:
 
-python GradientDescent.py
+python -m spacy download en_core_web_sm
 
+3. Run Task 1 Script
+python nlp.py
 
-📊 **Results & Analysis**
+4. Run Task 2 Script
+python token.py
 
-**Closed-form Solution:**
+---
+📚 Summary & Learning Outcomes
 
-Directly computes the best-fit line using matrix algebra
+From these two tasks, we learn how to:
 
-Fast and accurate for small datasets
+Build a basic text preprocessing pipeline (tokenization, stopword removal, lemmatization, POS-based filtering).
 
-**Gradient Descent:**
+Use NLTK for classical NLP preprocessing.
 
-Iteratively learns the parameters
+Use spaCy for modern Named Entity Recognition (NER).
 
-Slower but scalable to large datasets
+Implement a simple pronoun ambiguity warning based on pronoun presence.
 
-**MSE Loss Curve:**
-Shows smooth convergence of Gradient Descent
+These techniques are foundational building blocks for more advanced tasks like text classification, information extraction, question answering, and coreference resolution.
 
-✍️ **Conclusion:**
-With an appropriate learning rate and number of iterations, Gradient Descent converges very closely to the Closed-form solution.
 ---
 
 📂 **Project Structure**
 | File/Folder                         | Description                        |
 | ----------------------------------- | ---------------------------------- |
-| `linear_regression_gd_vs_normal.py` | Main script that runs both methods |
-| `requirements.txt`                  | Required Python packages           |
-| `README.md`                         | Project documentation (this file)  |
-| `figs/data_fit.png`                 | Raw data with both fitted lines    |
-| `figs/loss_curve.png`               | Loss curve for Gradient Descent    |
-
+| `nlp.py`   | Code for tokenization, stopword removal, lemmatization & POS-based filtering|
+|  `token.py`| Code for NER and pronoun ambiguity warning using an NLP model|
+| `requirements.txt`     | Python dependencies (NLTK, spaCy, etc.) |
+| `README.md`            | Documentation for the assignment (this file) |
 
 ---
 
@@ -68,11 +78,7 @@ With an appropriate learning rate and number of iterations, Gradient Descent con
 - **Name:** Varshika Indukuri  
 - **Student ID:** 700776627  
 - **Course / Section:** CS 5710 
-- **Assignment:** Programming Problem — Implement Gradient Descent for Linear Regression  
-- **Date:** 09/13/2025  
-
 ---
-
 
 📜 **License**
 This project is created for academic purposes and submitted as part of coursework. Unauthorized use, distribution, or modification is prohibited without permission.
